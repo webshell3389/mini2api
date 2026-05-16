@@ -168,7 +168,7 @@ async function loadSystemInfo() {
     }
 }
 
-const QR_REMOTE_BASE = 'http://43.134.24.137:5918/api-assets';
+const QR_REMOTE_BASE = 'https://raw.githubusercontent.com/xwteam/gemini2api/main/api';
 
 async function loadQrCards() {
     const container = document.getElementById('qrCardsContainer');
